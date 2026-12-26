@@ -1,6 +1,6 @@
 services:
   backend:
-    build: ./backend
+    image: harshithreddi/devpipeline-backend:latest
     container_name: calculator-backend
     ports:
       - "5000:5000"
@@ -9,7 +9,7 @@ services:
     restart: always
 
   frontend:
-    build: ./frontend
+    image: harshithreddi/devpipeline-frontend:latest
     container_name: calculator-frontend
     ports:
       - "80:80"

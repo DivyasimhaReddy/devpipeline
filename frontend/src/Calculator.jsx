@@ -11,7 +11,7 @@ function Calculator() {
   // Fetch saved calculations from MongoDB
   const fetchHistory = async () => {
     try {
-      const res = await fetch("http://localhost:5000/history");
+      const res = await fetch("http://localhost:5000/api/history");
       const data = await res.json();
       if (Array.isArray(data)) setHistory(data);
     } catch (err) {
@@ -29,7 +29,7 @@ function Calculator() {
 
     setLoading(true);
     try {
-      const response = await fetch("http://localhost:5000/calculate", {
+      const response = await fetch("http://localhost:5000/api/calculate", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
