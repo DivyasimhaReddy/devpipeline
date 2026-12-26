@@ -5,7 +5,7 @@ pipeline {
         DOCKERHUB_USER = "harshithreddi"
         BACKEND_IMAGE  = "${DOCKERHUB_USER}/devpipeline-backend"
         FRONTEND_IMAGE = "${DOCKERHUB_USER}/devpipeline-frontend"
-        EC2_HOST       = "ubuntu@YOUR_EC2_PUBLIC_IP"
+        EC2_HOST       = "ubuntu@3.107.252.104"
     }
 
     stages {
